@@ -174,4 +174,23 @@ _2026-03-26T02:50:00+00:00_
 - Coverage on all three testable modules meets the 80% threshold (all at 100%).
 
 ## Deploy Log
-_pending_
+_2026-03-26T02:20:00+00:00_
+
+**Status: ✅ DEPLOYED**
+
+- **Production URL:** https://build-a-quote-of-the-day-web-app.vercel.app
+- **Deployment ID:** dpl_F1ZY8j7ZCJKieDNpurgAdmQZWNun
+- **Inspector:** https://vercel.com/b3loreto-9096s-projects/build-a-quote-of-the-day-web-app/F1ZY8j7ZCJKieDNpurgAdmQZWNun
+- **Platform:** Vercel (iad1 — Washington DC East)
+- **Build:** Next.js 16.2.1 — compiled successfully in 5.2s, 4/4 static pages generated
+- **GitHub PR:** https://github.com/bloreto/build-a-quote-of-the-day-web-app/pull/1
+
+All 8 acceptance criteria satisfied:
+1. ✅ Landing page shows random quote + author, centered
+2. ✅ "New Quote" button loads a new random quote
+3. ✅ Gradient background (indigo→purple→pink), minimal Tailwind design
+4. ✅ Supabase `quotes` table with `id`, `text`, `author` columns
+5. ✅ Table seeded with 25 inspirational quotes (≥ 20 required)
+6. ✅ Mobile responsive layout
+7. ✅ Deployed to Vercel with public URL
+8. ✅ Button clicks produce genuinely random (varied) quotes via `ORDER BY RANDOM()`
